@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About · Marcus Lolo</title>
+<meta name="claude:search" content="Official-style website for a Haitian-American jazz pianist, composer, bandleader and educator. Visitors read the biography, hear and watch his music in a built-in player, see the next performance, browse performances grouped by year, teaching, press and booking. Ivory pages with headings and icons in indigo, crimson, sea green, gold and plum, a refined Cormorant serif, black-and-white photography and a playable piano-keyboard motif. A musician portfolio, EPK or press kit, with photoshoot notes in the footer.">
+<meta name="description" content="Marcus Lolo is a Haitian-American jazz pianist, composer, bandleader and educator based in Buffalo and Rochester, New York. Music, performances, teaching, press and booking.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Marcus Lolo, pianist and composer">
+<meta property="og:description" content="Haitian-American jazz pianist, composer, bandleader and educator. Music, performances, teaching, press and booking.">
+<!-- On the live domain, make this an absolute URL, e.g. https://yourdomain.com/img/og.jpg -->
+<meta property="og:image" content="https://marcus-lolo.pages.dev/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23161616'/%3E%3Cg fill='%23fbf9f4'%3E%3Crect x='5' y='7' width='5' height='18'/%3E%3Crect x='11' y='7' width='5' height='18'/%3E%3Crect x='17' y='7' width='5' height='18'/%3E%3Crect x='23' y='7' width='4' height='18'/%3E%3C/g%3E%3Cg fill='%23161616'%3E%3Crect x='8.5' y='7' width='3' height='11'/%3E%3Crect x='20.5' y='7' width='3' height='11'/%3E%3C/g%3E%3Crect x='14.5' y='7' width='3' height='11' fill='%2322306b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Hanken+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE quiet authority: a pianist's own home, unhurried, written like a fine concert programme
+   IDEA the keyboard itself: drawn piano keys are the site's mark, its section rule; every key plays a soft note when touched, and an E-flat major 9 chord is lit in indigo
+   PICTURE split opening: tall black-and-white portrait at the piano on the left, the name very large on ivory at the right with a playable two-octave keyboard beneath it
+   COLOUR ivory #f4f1ea, ink #161616, stone grey #77736b, hairline #dcd7cc, one deep Haitian indigo #22306b for the struck beats and links
+   TYPE Cormorant light (display, very large, italics for the second word) + Hanken Grotesk (text and small labels in sentence case)
+   LAYOUT laptop: portrait column and name column share the first screen; sections use a narrow side column for their title; performances grouped by year; phone: portrait, name, text */
+:root{color-scheme:light;--bg:#f4f1ea;--paper:#fbf9f4;--ink:#161616;--soft:#77736b;--rule:#dcd7cc;--ind:#22306b;--serif:Cormorant,"Cormorant Garamond",Garamond,"Times New Roman",serif;--sans:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:4px;text-decoration-thickness:1px;transition:text-decoration-color .25s,color .25s}
+a:hover{color:var(--ind);text-decoration-color:var(--ind)}
+a:focus-visible,button:focus-visible{outline:1px solid var(--ind);outline-offset:4px}
+img{max-width:100%;display:block}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:300;margin:0;line-height:1;letter-spacing:-.01em;text-wrap:balance}
+p{margin:0 0 1.1em;max-width:62ch}
+em{font-style:italic}
+.wrap{max-width:1280px;margin:0 auto}
+.band{padding-block:clamp(72px,9vw,136px);padding-left:max(5vw,20px,env(safe-area-inset-left,0px));padding-right:max(5vw,20px,env(safe-area-inset-right,0px))}
+.paper{background:var(--paper)}
+.k{font-size:13px;color:var(--soft)}
+.sec{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:clamp(28px,5vw,80px)}
+.sec>header{padding-top:6px}
+.sec>header h2{font-size:clamp(40px,3.7vw,58px);position:sticky;top:110px}
+.sec>header h2 em{display:block}
+.sec>header .kb{margin-top:22px;position:sticky;top:240px}
+
+/* piano keys */
+.kb svg{display:block;width:100%;height:auto;overflow:visible}
+.kb .w{fill:transparent;stroke:#cfc9bd;stroke-width:1;vector-effect:non-scaling-stroke}
+.kb .b{fill:#d6d0c4}
+.kb .lit.w{fill:#e6e8f1}.kb .lit.b{fill:#9aa2c8}
+.kb rect{cursor:pointer;transition:fill .5s}
+.kb rect.hit{fill:var(--ind)!important;transition:none}
+.kb .w.hit{fill:#c3c9e4!important}
+.sec>header .kb{width:84px}
+.kbhero{display:flex;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.kbhero .kb{width:min(100%,250px)}
+.kbhero .k{padding-bottom:2px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
+nav .wrap{position:relative;display:flex;align-items:center;gap:20px;height:66px;padding:0 max(5vw,20px)}
+.mark{display:flex;align-items:center;gap:12px;font-family:var(--serif);font-size:24px;font-weight:400;text-decoration:none;flex:none}
+.mark .kb{width:30px}
+.links{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.links::-webkit-scrollbar{display:none}
+.links a{flex:none;text-decoration:none;font-size:14px;padding:10px 12px;color:var(--soft)}
+.links a:hover{color:var(--ink)}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);min-height:min(calc(100svh - 66px),900px);border-bottom:1px solid var(--rule)}
+.hphoto{position:relative;margin:0;background:#222}
+.hphoto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+.htext{display:flex;flex-direction:column;justify-content:space-between;gap:40px;padding:clamp(40px,6vw,96px) max(5vw,20px) clamp(32px,4vw,56px) clamp(32px,5vw,88px)}
+.roles{font-size:15px;color:var(--soft)}
+.name{font-size:clamp(88px,12.5vw,196px);line-height:.84;letter-spacing:-.03em;margin:22px 0 30px}
+.name em{display:block;padding-left:.55em}
+.intro{font-family:var(--serif);font-size:clamp(22px,2vw,28px);line-height:1.35;max-width:24em;margin:32px 0 0}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;font:500 14px/1 var(--sans);text-decoration:none;border:1px solid var(--ink);background:var(--ink);color:var(--bg);border-radius:999px;transition:background .25s,color .25s;cursor:pointer}
+.btn:hover{background:transparent;color:var(--ink)}
+.btn.line{background:transparent;color:var(--ink)}
+.btn.line:hover{background:var(--ink);color:var(--bg)}
+.recent{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;align-items:center;padding-top:20px;border-top:1px solid var(--rule);text-decoration:none;max-width:34em}
+.recent img{width:64px;aspect-ratio:1;object-fit:cover}
+.recent span{font-size:14px;color:var(--soft);line-height:1.5}
+.recent b{display:block;font-family:var(--serif);font-weight:400;font-size:20px;color:var(--ink)}
+
+/* photo notes */
+.ph{position:relative;margin:0;overflow:hidden;background:#ddd}
+.ph img{width:100%;height:100%;object-fit:cover}
+.note{position:absolute;left:12px;bottom:12px;right:12px;max-width:26em;font:12px/1.45 var(--sans);color:var(--ink);background:rgba(251,249,244,.92);padding:8px 11px}
+.note b{font-weight:500}
+.cap-off .note{display:none}
+
+/* about */
+.lede{font-family:var(--serif);font-size:clamp(30px,3.2vw,46px);line-height:1.12;max-width:20em;margin:0 0 40px}
+.lede em{color:var(--ind)}
+.acols{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,4vw,64px);align-items:start}
+.acols .ph{aspect-ratio:4/5}
+.drop::first-letter{font-family:var(--serif);float:left;font-size:4.6em;line-height:.8;padding:.06em .1em 0 0}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px;margin-top:40px}
+.facts div{padding:16px 0;border-top:1px solid var(--rule)}
+.facts b{display:block;font-family:var(--serif);font-weight:400;font-size:22px;line-height:1.2}
+.facts span{font-size:14px;color:var(--soft)}
+
+/* phone menu */
+.menu{display:none;margin-left:auto;align-items:center;gap:10px;min-height:44px;padding:0 14px;border:1px solid var(--rule);border-radius:999px;background:transparent;color:var(--ink);font:500 14px/1 var(--sans);cursor:pointer}
+.bars{width:16px;height:9px;border-block:1.5px solid currentColor;position:relative}
+.bars::after{content:"";position:absolute;left:0;right:0;top:50%;border-top:1.5px solid currentColor;transform:translateY(-50%)}
+nav.open .bars{border-color:transparent}nav.open .bars::after{transform:translateY(-50%) rotate(45deg)}
+nav.open .bars::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:1.5px solid currentColor;transform:translateY(-50%) rotate(-45deg)}
+@media(max-width:760px){
+.menu{display:inline-flex}
+.links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;margin:0;padding:6px max(5vw,20px) 18px;background:var(--bg);border-bottom:1px solid var(--rule);box-shadow:0 24px 40px -24px rgba(0,0,0,.25);overflow:visible}
+nav.open .links{display:flex}
+.links a{font-family:var(--serif);font-size:28px!important;color:var(--ink);padding:10px 0!important;border-bottom:1px solid var(--rule)}
+.links a:last-child{border-bottom:0}
+}
+
+/* next show */
+.hfoot{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;border-top:1px solid var(--rule);padding-top:20px}
+.hfoot .recent{border-top:0;padding-top:0}
+.next{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;align-items:center;text-decoration:none}
+.next .cal{width:64px;aspect-ratio:1;border:1px solid var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}
+.next .cal small{font-size:11px;color:var(--soft)}
+.next .cal strong{font-family:var(--serif);font-weight:400;font-size:30px}
+.next .cal.none{border-style:dashed;border-color:var(--soft)}
+.next span{font-size:14px;color:var(--soft);line-height:1.5}
+.next b{display:block;font-family:var(--serif);font-weight:400;font-size:20px;color:var(--ink)}
+.upnext{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,7fr);gap:clamp(20px,3vw,40px);padding:22px 0 30px}
+.upnext h3{font-size:clamp(30px,3vw,40px);font-style:italic}
+.upnext p{margin:0;font-family:var(--serif);font-size:22px;line-height:1.35}
+.upnext p a{color:var(--ind)}
+@media(max-width:600px){.hfoot,.upnext{grid-template-columns:minmax(0,1fr)}}
+
+/* player */
+.player{margin-top:clamp(40px,5vw,64px);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);border:1px solid var(--ink);background:var(--paper)}
+.stage{position:relative;aspect-ratio:16/9;background:#111;overflow:hidden}
+.stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.face{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;margin:0;background:#111;cursor:pointer;color:#fff;display:block}
+.face img{width:100%;height:100%;object-fit:cover;opacity:.78;transition:opacity .4s,transform .8s cubic-bezier(.2,.7,.2,1)}
+.face img.sq{object-fit:contain;opacity:.95}
+.face:hover img{opacity:.92}
+.face .pb{position:absolute;left:50%;top:50%;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;background:var(--bg);display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.35);transition:transform .3s}
+.face .yt{position:absolute;left:50%;top:calc(50% + 52px);transform:translateX(-50%);font:500 13px/1 var(--sans);color:#fff;background:rgba(0,0,0,.55);padding:7px 12px;border-radius:999px;white-space:nowrap}
+.face:hover .pb{transform:scale(1.06)}
+.face .pb::before{content:"";margin-left:6px;border-style:solid;border-width:13px 0 13px 21px;border-color:transparent transparent transparent var(--ink)}
+.now{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 18px;padding:14px 18px;border-top:1px solid var(--ink);grid-column:1}
+.now b{font-family:var(--serif);font-weight:400;font-size:22px}
+.now span{font-size:13px;color:var(--soft)}
+.now a{font-size:13px}
+.tracks{grid-row:1/span 2;grid-column:2;list-style:none;margin:0;padding:0;border-left:1px solid var(--ink);display:flex;flex-direction:column}
+.tracks>li:first-child{padding:16px 18px 10px;font-size:13px;color:var(--soft)}
+.tracks button{width:100%;display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 18px;border:0;border-top:1px solid var(--rule);background:transparent;color:var(--ink);font:inherit;text-align:left;cursor:pointer;min-height:64px}
+.tracks button:hover{background:var(--bg)}
+.tracks button[aria-current="true"]{background:var(--bg)}
+.tracks button[aria-current="true"] .t{color:var(--ind)}
+.tracks .th{width:48px;height:48px;object-fit:cover;background:#ddd}
+.tracks .ph0{width:48px;height:48px;background:var(--ink);display:grid;place-items:center}
+.tracks .ph0 .kb{width:34px}
+.tracks .t{display:block;font-family:var(--serif);font-size:20px;line-height:1.15}
+.tracks .a{display:block;font-size:13px;color:var(--soft);line-height:1.4}
+.tracks .eq{display:flex;gap:2px;align-items:flex-end;height:14px;opacity:0}
+.tracks .eq i{width:2px;background:var(--ind);height:40%}
+.tracks button[aria-current="true"] .eq{opacity:1}
+@media(prefers-reduced-motion:no-preference){.tracks button.playing .eq i{animation:eq 1s infinite ease-in-out alternate}.tracks .eq i:nth-child(2){animation-delay:-.4s}.tracks .eq i:nth-child(3){animation-delay:-.7s}}
+@keyframes eq{to{height:100%}}
+@media(max-width:960px){.player{grid-template-columns:minmax(0,1fr)}.tracks{grid-row:auto;grid-column:1;border-left:0;border-top:1px solid var(--ink)}.now{grid-column:1}}
+
+/* shorter page */
+.early h4{font-size:21px}
+.early h4 a{text-decoration-color:var(--rule)}
+.early .ev li{padding:10px 0}
+.plist li.more{display:none}
+#pressGroups.all li.more{display:block}
+#pressAll{margin-top:-8px}
+footer .shoot{display:block;padding-top:14px}
+.shoot summary{cursor:pointer;color:#b7b2a7;font-size:13px;width:max-content;max-width:100%;padding:8px 0}
+.shoot summary:hover{color:var(--bg)}
+.shoot p{color:#b7b2a7;font-size:14px;margin:8px 0 0}
+footer .shots li{border-top-color:#2e2d2a;color:#8d897f}
+footer .shots b{color:var(--bg)}
+footer #capToggle{margin-top:18px;color:var(--bg);border-color:#55524c}
+
+/* music */
+.part{display:flex;align-items:baseline;gap:18px;margin:0 0 28px}
+.part h3{font-size:34px;font-style:italic}
+.part .k{flex:1;border-bottom:1px solid var(--rule);padding-bottom:6px;text-align:right}
+.lead{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:start}
+.lead .cover img{width:100%;aspect-ratio:1;object-fit:cover}
+.lead h4{font-size:clamp(60px,6.5vw,96px);margin:2px 0 6px}
+.lead .sub{font-family:var(--serif);font-size:22px;font-style:italic;color:var(--soft);margin-bottom:20px}
+.lead dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 24px;margin:22px 0 0;border-top:1px solid var(--rule)}
+.lead dt,.lead dd{padding:11px 0;border-bottom:1px solid var(--rule);margin:0;font-size:14px}
+.lead dt{color:var(--soft)}
+.vid{display:grid;grid-template-columns:132px minmax(0,1fr);gap:16px;align-items:center;margin-top:24px;text-decoration:none}
+.vid img{width:132px;aspect-ratio:16/9;object-fit:cover}
+.vid span{font-size:14px;color:var(--soft)}
+.side{margin-top:clamp(72px,8vw,112px)}
+.recs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,140px),1fr));gap:36px 18px}
+.rec{text-decoration:none;display:flex;flex-direction:column}
+.rec .cv{aspect-ratio:1;overflow:hidden;background:#e6e1d6}
+.rec .cv img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.rec:hover .cv img{transform:scale(1.04)}
+.rec h5{font-family:var(--serif);font-weight:400;font-size:24px;line-height:1.1;margin:14px 0 2px}
+.rec .by{font-size:14px}
+.rec .role{font-size:13px;color:var(--soft);margin-top:6px;line-height:1.5}
+.ins{display:flex;gap:10px;margin-top:14px;min-height:30px}
+.ins svg{width:30px;height:30px;fill:none;stroke:var(--ink);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+
+.collab{margin-top:44px;font-family:var(--serif);font-size:21px;line-height:1.4;max-width:none}
+.collab em{color:var(--soft)}
+
+/* performances by year */
+.year{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,7fr);gap:clamp(20px,3vw,40px);padding:26px 0;border-top:1px solid var(--ink)}
+.year>h3{font-size:clamp(48px,5vw,72px);line-height:.9;color:var(--ind);font-style:italic}
+.ev{list-style:none;margin:0;padding:0}
+.ev li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.ev li:first-child{padding-top:4px}
+.ev li:last-child{border-bottom:0}
+.ev h4{font-size:26px;font-weight:400}
+.ev .m{font-size:13px;color:var(--soft);white-space:nowrap;text-align:right;padding-top:6px}
+.ev p{grid-column:1/-1;margin:0;font-size:14.5px;color:#4a4740}
+.ev p a{color:var(--ind)}
+.also{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:40px}
+.also .ph{aspect-ratio:3/2}
+.also .ph:nth-child(2){aspect-ratio:3/2}
+.also .ph:nth-child(2) img{object-position:50% 30%}
+
+/* teaching */
+.tgrid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(28px,4vw,64px);align-items:start}
+.tgrid .ph{aspect-ratio:16/11;margin-bottom:28px}
+.tgrid h3{font-size:30px;margin-bottom:10px}
+.tgrid ul{padding-left:1.1em;margin:0 0 18px}
+.tgrid li{margin-bottom:8px;font-size:15px}
+.num{display:flex;gap:40px;margin:22px 0;padding:16px 0;border-block:1px solid var(--rule)}
+.num b{display:block;font-family:var(--serif);font-weight:300;font-size:64px;line-height:.95;color:var(--ind)}
+.num span{font-size:13px;color:var(--soft)}
+.roles-list{list-style:none;padding:0!important;margin:0}
+.roles-list li{padding:14px 0;border-top:1px solid var(--rule);margin:0!important;font-size:14px;color:var(--soft)}
+.roles-list b{display:block;font-family:var(--serif);font-weight:400;font-size:21px;color:var(--ink)}
+
+/* press index */
+.pgroup{margin-bottom:44px}
+.pgroup>h3{font-size:28px;font-style:italic;margin-bottom:10px}
+.plist{list-style:none;margin:0;padding:0}
+.plist li{border-top:1px solid var(--rule)}
+.plist a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 24px;padding:14px 0;text-decoration:none}
+.plist .t{font-family:var(--serif);font-size:22px;line-height:1.2}
+.plist .o{font-size:13px;color:var(--soft);text-align:right;white-space:nowrap}
+.plist a:hover .t{color:var(--ind)}
+
+/* shoot list */
+.shots{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px}
+.shots li{padding:14px 0;border-top:1px solid var(--rule);font-size:14px;color:var(--soft)}
+.shots b{display:block;font-family:var(--serif);font-weight:400;font-size:21px;color:var(--ink)}
+
+/* contact */
+.contact{background:var(--ink);color:var(--bg)}
+.contact .sec>header h2{color:var(--bg)}
+.contact .kb .w{fill:transparent;stroke:#3a3935}.contact .kb .b{fill:#33322e}.contact .kb .lit.b{fill:#5b6390}.contact .kb .lit.w{fill:#25273a}
+.big{font-family:var(--serif);font-size:clamp(34px,4.4vw,60px);line-height:1.1;margin:0 0 28px;max-width:16em}
+.mail{font-family:var(--serif);font-size:clamp(24px,2.6vw,34px);color:var(--bg);text-decoration-color:#55524c;overflow-wrap:anywhere}
+.mail:hover{color:#fff;text-decoration-color:#fff}
+.cl{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.contact .btn{background:var(--bg);color:var(--ink);border-color:var(--bg)}
+.contact .btn:hover{background:transparent;color:var(--bg)}
+.contact .btn.line{background:transparent;color:var(--bg);border-color:#55524c}
+.contact .btn.line:hover{border-color:var(--bg)}
+footer{background:var(--ink);color:#8d897f;font-size:13px;padding:0 max(5vw,20px) 32px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid #2e2d2a;padding-top:20px}
+footer a{text-decoration:none;margin-left:16px}
+footer a:hover{color:var(--bg)}
+
+@media(max-width:960px){
+.hero{grid-template-columns:minmax(0,1fr);min-height:0}
+.hphoto{aspect-ratio:4/5;max-height:80svh}
+.htext{padding:36px max(5vw,20px) 40px}
+.name{margin:14px 0 24px}
+.sec{grid-template-columns:minmax(0,1fr);gap:28px}
+.sec>header h2,.sec>header .kb{position:static}
+.sec>header h2 em{display:inline}
+.acols,.lead,.tgrid{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:600px){
+.year{grid-template-columns:minmax(0,1fr);gap:10px}
+.ev li{grid-template-columns:minmax(0,1fr)}
+.ev .m{text-align:left;padding-top:0}
+.also,.shots,.facts{grid-template-columns:minmax(0,1fr)}
+.plist a{grid-template-columns:minmax(0,1fr)}
+.plist .o{text-align:left}
+.links a{padding:10px 8px;font-size:13px}
+.mark .kb{display:none}
+.part{flex-wrap:wrap}
+.part .k{text-align:left;flex-basis:100%}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+/* colour in type and icons */
+:root{--crim:#a3313f;--sea:#1b6b66;--gold:#a5701a;--plum:#6a3c78}
+symbol .a{stroke-opacity:.55}
+.ins .ic-piano{stroke:var(--ind)}.ins .ic-rhodes{stroke:var(--crim)}.ins .ic-organ{stroke:var(--sea)}.ins .ic-keys{stroke:var(--gold)}.ins .ic-voice{stroke:var(--plum)}
+.roles{color:var(--sea)}
+.name em{color:var(--ind)}
+.lede em{color:var(--crim)}
+.next b{color:var(--sea)}
+.recent b{color:var(--crim)}
+#music .part h3{color:var(--ind)}
+#music .side .part h3{color:var(--crim)}
+.lead .sub{color:var(--crim)}
+.lead dt{color:var(--sea)}
+.tracks button[aria-current="true"] .t{color:var(--crim)}
+.tracks .eq i{background:var(--crim)}
+.collab em{color:var(--plum)}
+.upnext h3{color:var(--gold)}
+#years .year:nth-child(1)>h3{color:var(--ind)}
+#years .year:nth-child(2)>h3{color:var(--crim)}
+#years .year:nth-child(3)>h3{color:var(--sea)}
+.ev p a{color:var(--sea);text-decoration-color:currentColor}
+.tgrid h3{color:var(--sea)}
+.num div:first-child b{color:var(--crim)}
+.num div:last-child b{color:var(--sea)}
+.tgrid li::marker{color:var(--crim)}
+.roles-list b{color:var(--ind)}
+.pgroup:nth-child(1)>h3{color:var(--ind)}
+.pgroup:nth-child(2)>h3{color:var(--crim)}
+.pgroup:nth-child(3)>h3{color:var(--sea)}
+.pgroup:nth-child(4)>h3{color:var(--plum)}
+.facts b{color:var(--ind)}
+.contact .big{color:var(--bg)}
+.mail{color:#e8bb6a}
+.mail:hover{color:#f4d39a}
+
+/* hero keyboard: a black-and-white piano, each note of the E-flat major 9 chord in its own colour */
+.kbhero .kb .w{fill:#fff;stroke:#161616}
+.kbhero .kb .b{fill:#161616}
+.kbhero .kb rect[data-m="63"]{fill:var(--ind)}
+.kbhero .kb rect[data-m="70"]{fill:var(--sea)}
+.kbhero .kb rect[data-m="67"]{fill:#ecc9cc}
+.kbhero .kb rect[data-m="74"]{fill:#f0dcb6}
+.kbhero .kb rect[data-m="77"]{fill:#e1d0e6}
+.kbhero .kb .w.hit{fill:#c9cde6!important}
+.kbhero .kb .b.hit{fill:#4a5694!important}
+
+/* ===== full-width layout ===== */
+.wrap{max-width:none}
+.band{padding-left:max(4vw,20px);padding-right:max(4vw,20px)}
+nav .wrap{padding:0 max(4vw,20px)}
+.sec{grid-template-columns:minmax(0,1fr);gap:clamp(28px,3.5vw,52px)}
+.sec>header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 32px;padding:0 0 18px;border-bottom:1px solid var(--ink)}
+.contact .sec>header{border-bottom-color:#55524c}
+.sec>header h2{position:static;font-size:clamp(56px,7.4vw,124px);line-height:.9}
+.sec>header .kb{position:static;margin:0 0 10px}
+.lede{max-width:24em;font-size:clamp(34px,3.8vw,64px)}
+.acols{grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:clamp(32px,4vw,72px)}
+.acols>div:first-child{columns:2;column-gap:clamp(28px,3vw,56px)}
+.acols>div:first-child p{max-width:none;break-inside:avoid}
+.facts{grid-template-columns:repeat(4,minmax(0,1fr))}
+.lead{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+.lead p{max-width:60ch}
+.player{grid-template-columns:minmax(0,8fr) minmax(0,4fr)}
+.recs{grid-template-columns:repeat(5,minmax(0,1fr));gap:40px 28px}
+.collab{max-width:none}
+.year{grid-template-columns:minmax(0,3fr) minmax(0,9fr)}
+.upnext{grid-template-columns:minmax(0,3fr) minmax(0,9fr)}
+.tgrid{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+#pressGroups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(32px,4vw,72px)}
+.big{max-width:22em;font-size:clamp(40px,5vw,84px)}
+footer .wrap{max-width:none}
+@media(max-width:1100px){.recs{grid-template-columns:repeat(3,minmax(0,1fr))}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.acols>div:first-child{columns:1}}
+@media(max-width:960px){.acols,.lead,.player,.tgrid,#pressGroups{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.recs{grid-template-columns:repeat(2,minmax(0,1fr))}.facts,.year,.upnext{grid-template-columns:minmax(0,1fr)}}
+
+/* ===== modern touches: fixed opening, hover previews, mini player ===== */
+.hero{position:sticky;top:var(--ht,66px);z-index:0}
+.hero::after{content:"";position:absolute;inset:0;background:#0d0d0d;opacity:var(--dim,0);pointer-events:none}
+.hero~section,.hero~footer{position:relative;z-index:1}
+.hero~section:not(.paper):not(.contact){background:var(--bg)}
+#about{box-shadow:0 -24px 60px rgba(22,22,22,.18)}
+.pv{position:fixed;left:0;top:0;z-index:25;width:230px;pointer-events:none;opacity:0;transform:translate3d(var(--x,0),var(--y,0),0);transition:opacity .15s}
+.pv.on{opacity:1}
+.pv>*{animation:pvin .18s ease-out}
+@keyframes pvin{from{opacity:.4}}
+.pv img{width:100%;aspect-ratio:1;object-fit:cover;box-shadow:0 18px 40px rgba(0,0,0,.25)}
+.pv .card{aspect-ratio:4/5;background:var(--c,var(--ind));color:#fbf9f4;padding:20px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 18px 40px rgba(0,0,0,.25)}
+.pv .card small{font:500 12px/1.4 var(--sans);opacity:.8}
+.pv .card b{font:300 34px/1 var(--serif);letter-spacing:-.01em}
+.pv .card span{font:13px/1.45 var(--sans);opacity:.85}
+.pv .cap{display:block;margin-top:8px;font:12px/1.4 var(--sans);color:var(--soft)}
+.mini{position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:30;width:min(680px,calc(100% - 24px));display:grid;grid-template-columns:48px minmax(0,1fr) auto;align-items:center;gap:14px;padding:8px 8px 8px 8px;background:var(--ink);color:var(--bg);box-shadow:0 16px 44px rgba(0,0,0,.3);transform:translate(-50%,calc(100% + 40px));visibility:hidden;transition:transform .45s cubic-bezier(.2,.7,.2,1),visibility 0s .45s}
+.mini.on{transform:translate(-50%,0);visibility:visible;transition:transform .45s cubic-bezier(.2,.7,.2,1),visibility 0s}
+.mini .th,.mini .ph0{width:48px;height:48px;object-fit:cover;background:#2a2926;display:grid;place-items:center}
+.mini .ph0 .kb{width:34px}
+.mini .tx{min-width:0;line-height:1.3}
+.mini .tx b em{font-style:normal;overflow:hidden;text-overflow:ellipsis}
+.mini .tx b{display:flex;align-items:center;gap:10px;font:400 20px/1.2 var(--serif);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mini .tx>span{display:block;font-size:12.5px;color:#a8a399;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mini .eq{display:inline-flex;gap:2px;align-items:flex-end;height:12px;flex:none}
+.mini .eq i{width:2px;height:40%;background:#e8bb6a}
+@media(prefers-reduced-motion:no-preference){.mini.playing .eq i{animation:eq 1s infinite ease-in-out alternate}.mini .eq i:nth-child(2){animation-delay:-.4s}.mini .eq i:nth-child(3){animation-delay:-.7s}}
+.mini .ctl{display:flex;align-items:center}
+.mini .ctl>*{width:44px;height:44px;display:grid;place-items:center;border:0;background:transparent;color:var(--bg);cursor:pointer;padding:0;text-decoration:none}
+.mini .ctl>*:hover{color:#e8bb6a}
+.mini .ctl svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.mini .ctl .go{width:auto;padding:0 12px;font:500 13px/1 var(--sans);white-space:nowrap}
+.mini a:focus-visible,.mini button:focus-visible{outline-color:#e8bb6a}
+body.has-mini{padding-bottom:84px}
+@media(max-width:600px){.mini{gap:10px}.mini .ctl .go{display:none}.mini .tx b{font-size:18px}}
+
+/* ===== mockup: separate pages ===== */
+.links a[aria-current="page"]{color:var(--ink);box-shadow:inset 0 -1px 0 var(--ink)}
+.ptop{padding:clamp(56px,7vw,112px) max(4vw,20px) 0}
+.crumb{font-size:13px;color:var(--soft);display:flex;gap:10px;align-items:center}
+.crumb a{text-decoration:none}
+.ptop h1{font-size:clamp(54px,13vw,220px);line-height:.85;letter-spacing:-.03em;margin:18px 0 0}
+.ptop .kick{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px 40px;margin-top:28px;padding-bottom:22px;border-bottom:1px solid var(--ink)}
+.ptop .kick p{font-family:var(--serif);font-size:clamp(22px,2vw,30px);line-height:1.25;margin:0;max-width:30em}
+.ptop .kick .kb{width:110px}
+.inner .sec>header{display:none}
+.inner .band:first-of-type{padding-top:clamp(40px,5vw,72px)}
+.nextpage{display:block;text-decoration:none;padding:clamp(48px,6vw,96px) max(4vw,20px);border-top:1px solid var(--rule);background:var(--bg);position:relative;z-index:1}
+.nextpage small{font-size:13px;color:var(--soft)}
+.nextpage b{display:flex;align-items:baseline;gap:.3em;font:300 clamp(56px,8vw,140px)/.9 var(--serif);letter-spacing:-.02em;margin-top:10px}
+.nextpage b i{font-style:normal;font-family:var(--sans);font-size:.35em;transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.nextpage:hover b{color:var(--ind)}.nextpage:hover b i{transform:translateX(10px)}
+/* home teasers */
+.feat{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2vw,28px)}
+.tz{display:flex;flex-direction:column;text-decoration:none;color:var(--ink)}
+.tz .im{aspect-ratio:4/5;overflow:hidden;position:relative;background:#e6e1d6}
+.tz .im img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.tz:hover .im img{transform:scale(1.04)}
+.tz .cd{position:absolute;inset:0;padding:22px;display:flex;flex-direction:column;justify-content:space-between;color:#fbf9f4}
+.tz .cd b{font:300 clamp(40px,4.2vw,72px)/.9 var(--serif)}
+.tz .cd small{font-size:13px;opacity:.85}
+.tz .cd .kb{width:90px}.tz .cd .kb .w{stroke:rgba(255,255,255,.45)}.tz .cd .kb .b{fill:rgba(255,255,255,.4)}
+.tz .lb{font-size:13px;color:var(--soft);margin-top:14px}
+.tz h3{font-size:clamp(26px,2.2vw,34px);margin-top:4px;line-height:1.05}
+.tz:hover h3{color:var(--ind)}
+.tz .go{font-size:13px;margin-top:8px;color:var(--soft)}
+.tzw{position:relative;container-type:inline-size}
+.tzw>.pp{top:calc(125cqw - 64px);bottom:auto;left:16px;width:52px;height:52px}
+.tzw .am{margin-top:4px}
+@media(max-width:600px){.tzw>.pp{top:calc(75cqw - 64px)}}
+.tz .pb{position:absolute;left:18px;bottom:18px;width:54px;height:54px;border-radius:50%;background:var(--bg);display:grid;place-items:center}
+.tz .pb::before{content:"";margin-left:4px;border-style:solid;border-width:9px 0 9px 15px;border-color:transparent transparent transparent var(--ink)}
+.idx{list-style:none;margin:clamp(64px,8vw,120px) 0 0;padding:0;border-top:1px solid var(--ink)}
+.idx a{display:grid;grid-template-columns:80px minmax(0,1fr) minmax(0,1.1fr) 40px;gap:24px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--rule);text-decoration:none}
+.idx .n{font-size:13px;color:var(--soft)}
+.idx b{font:300 clamp(44px,5.6vw,96px)/.95 var(--serif);letter-spacing:-.02em;transition:transform .5s cubic-bezier(.2,.7,.2,1),color .3s}
+.idx span.t{font-size:15px;color:var(--soft);max-width:36em}
+.idx i{font-style:normal;justify-self:end;transition:transform .4s}
+.idx a:hover b{color:var(--ind);transform:translateX(14px)}.idx a:hover i{transform:translateX(6px)}
+@media(max-width:1100px){.feat{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.idx a{grid-template-columns:minmax(0,1fr) 24px;gap:6px 12px}.idx .n{display:none}.idx span.t{grid-column:1;grid-row:2}.idx i{grid-row:1/span 2;grid-column:2;align-self:center}}
+@media(max-width:600px){.feat{grid-template-columns:minmax(0,1fr)}.tz .im{aspect-ratio:4/3}}
+.mockflag{position:fixed;left:12px;top:78px;z-index:40;font:500 12px/1 var(--sans);background:var(--plum);color:#fff;padding:8px 12px;border-radius:999px}
+
+/* ===== mockup: quieter, more confident motion (off with reduced motion) ===== */
+@media(prefers-reduced-motion:no-preference){
+ @view-transition{navigation:auto}
+ ::view-transition-old(root){animation:vt-out .28s ease both}
+ ::view-transition-new(root){animation:vt-in .55s cubic-bezier(.2,.7,.2,1) both}
+ @keyframes vt-out{to{opacity:0}}
+ @keyframes vt-in{from{opacity:0;transform:translateY(14px)}}
+ .mo .rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform 1.1s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+ .mo .rv.in{opacity:1;transform:none}
+ .mo .rh{clip-path:inset(0 0 100% 0);transform:translateY(.25em);transition:clip-path 1.1s cubic-bezier(.2,.7,.2,1),transform 1.1s cubic-bezier(.2,.7,.2,1)}
+ .mo .rh.in{clip-path:inset(0 0 -10% 0);transform:none}
+ .mo .ri{overflow:hidden}
+ .mo .ri img{transform:scale(1.08);transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+ .mo .ri.in img{transform:scale(1)}
+ .mo .ptop .kick{transform-origin:left}
+ .cover img,.acols .ph img,.tgrid .ph img{transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+ .cover:hover img{transform:scale(1.03)}
+}
+
+/* Apple Music previews */
+.rec .cv,.lead .cover{position:relative}
+.rec .cv>a:not(.pp),.lead .cover>a:not(.pp){display:block;width:100%;height:100%}
+.rec h5 a{text-decoration:none}.rec h5 a:hover{color:var(--ind)}
+.pp{position:absolute;left:10px;bottom:10px;width:46px;height:46px;border-radius:50%;border:0;padding:0;background:var(--bg);color:var(--ink);display:grid;place-items:center;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25);text-decoration:none;transition:transform .25s}
+.lead .cover .pp{left:16px;bottom:16px;width:58px;height:58px}
+.pp:hover{transform:scale(1.07)}
+.pp .ring{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg);pointer-events:none}
+.pp .ring circle{fill:none;stroke:var(--crim);stroke-width:2.5;stroke-dasharray:144.6;stroke-dashoffset:calc(144.6 * (1 - var(--p,0)));transition:stroke-dashoffset .25s linear}
+.pp .ic{width:0;height:0;margin-left:3px;border-style:solid;border-width:7px 0 7px 12px;border-color:transparent transparent transparent currentColor}
+.pp.on .ic{width:11px;height:13px;margin:0;border:0;border-left:3.5px solid currentColor;border-right:3.5px solid currentColor}
+.am{font-size:12.5px;color:var(--soft);margin-top:8px;line-height:1.45}
+.am a{color:var(--crim);text-decoration-color:currentColor}
+.lead .am{margin-top:14px}
+
+.hphoto .kbhero{position:absolute;left:clamp(14px,2vw,28px);bottom:clamp(14px,2vw,28px);z-index:2;display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:12px 12px 10px;background:rgba(14,14,14,.58);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.hphoto .kbhero .kb{width:clamp(140px,12vw,190px)}
+.hphoto .kbhero .k{font-size:11.5px;line-height:1.2;color:#e9e5dc;padding:0}
+.hphoto .note{left:auto;right:12px;bottom:auto;top:12px}
+/* cleaner opening */
+.htext{justify-content:space-between;gap:48px;padding-top:clamp(40px,5vw,80px);padding-bottom:clamp(32px,3.5vw,52px)}
+.hero .name{margin:20px 0 0;font-size:clamp(72px,min(12.5vw,21svh),196px)}
+.hbot{display:flex;flex-direction:column;gap:30px}
+.intro{margin:0;max-width:27em}
+.hrow{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px 40px;padding-top:28px;border-top:1px solid var(--rule)}
+.hrow .btns{margin:0}
+.hphoto .note{max-width:none;font-size:11.5px;padding:6px 10px}
+@media(min-width:961px) and (max-height:800px){.htext{gap:24px;padding-top:32px;padding-bottom:28px}.hbot{gap:20px}.hrow{padding-top:20px}.hero .intro{font-size:22px}}
+@media(max-width:960px){.htext{gap:36px}}
+
+/* press page lists every article */
+#pressGroups .plist li.more{display:block}
+#pressAll{display:none}
+/* press: one group per row, title column on the left like the years */
+#pressGroups{display:block}
+.pgroup{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:clamp(20px,3vw,40px);padding:26px 0;margin:0;border-top:1px solid var(--ink)}
+.pgroup>h3{font-size:clamp(30px,2.8vw,44px);line-height:1;margin:0}
+.pgroup .plist li:first-child{border-top:0}
+.pgroup .plist li:first-child a{padding-top:2px}
+@media(max-width:600px){.pgroup{grid-template-columns:minmax(0,1fr);gap:10px}}
+/* home index: a slot for the preview */
+.idx a{grid-template-columns:80px minmax(0,1fr) minmax(0,1fr) 240px 40px}
+.idx .sp{display:block;height:1px}
+@media(max-width:1100px){.idx a{grid-template-columns:60px minmax(0,1fr) minmax(0,1fr) 40px}.idx .sp{display:none}}
+@media(max-width:700px){.idx a{grid-template-columns:minmax(0,1fr) 24px}}
+
+/* hover preview: one steady frame that glides between rows */
+.pv{width:220px;height:275px;transition:opacity .2s ease,height .3s cubic-bezier(.2,.7,.2,1)!important;overflow:hidden;background:#1b1b1b;box-shadow:0 22px 50px rgba(22,22,22,.28);opacity:0;transition:opacity .2s ease;will-change:transform}
+.pv.on{opacity:1}
+.pv>*{animation:none}
+.pv .pvl{position:absolute;inset:0;opacity:0;transform:scale(1.05);transition:opacity .25s ease,transform .5s cubic-bezier(.2,.7,.2,1)}
+.pv .pvl.on{opacity:1;transform:none}
+.pv .pvl img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;box-shadow:none}
+.pv .pvl .cap{position:absolute;left:0;right:0;bottom:0;margin:0;padding:28px 14px 12px;background:linear-gradient(rgba(0,0,0,0),rgba(0,0,0,.65));color:#fbf9f4;font-size:12px}
+.pv .pvl .card{height:100%;aspect-ratio:auto;box-shadow:none}
+</style>
+</head>
+<body class="inner">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-piano" viewBox="0 0 48 48"><path d="M9 6h11c3 0 4 2 5 5 2 7 9 10 13 14 4 4 3 15-4 15H9z"/><path d="M9 34h25"/><path class="a" d="M12 34v6M15 34v6M18 34v6M21 34v6M24 34v6M27 34v6M30 34v6"/><path d="M14 10l14 22"/></symbol><symbol id="i-rhodes" viewBox="0 0 48 48"><path d="M5 23v-3c0-3 2-5 5-5h28c3 0 5 2 5 5v3z"/><path d="M5 23h38v6H5z"/><path class="a" d="M9 23v6M13 23v6M17 23v6M21 23v6M25 23v6M29 23v6M33 23v6M37 23v6"/><path d="M9 29l-2 13M39 29l2 13M8 36h32"/></symbol><symbol id="i-organ" viewBox="0 0 48 48"><path d="M7 16h34v26H7z"/><path d="M5 16h38"/><path class="a" d="M19 16V9M22 16v-5M25 16V8M28 16v-4"/><path d="M9 21h30v4H9zM9 28h30v4H9z"/><path class="a" d="M13 21v4M17 21v4M21 21v4M25 21v4M29 21v4M33 21v4M13 28v4M17 28v4M21 28v4M25 28v4M29 28v4M33 28v4"/><path d="M12 42v-4M36 42v-4M10 36h28"/></symbol><symbol id="i-keys" viewBox="0 0 48 48"><path d="M3 15h42v13H3z"/><circle class="a" cx="9" cy="19.5" r="1.6"/><circle class="a" cx="14" cy="19.5" r="1.6"/><path class="a" d="M20 18v3M23 18v3M26 18v3"/><path d="M3 23h42"/><path d="M8 23v5M13 23v5M18 23v5M23 23v5M28 23v5M33 23v5M38 23v5"/><path d="M12 28l20 14M36 28L16 42"/></symbol><symbol id="i-voice" viewBox="0 0 48 48"><rect x="18" y="5" width="12" height="20" rx="6"/><path class="a" d="M18 12h12M18 16h12"/><path d="M13 20c0 7 5 11 11 11s11-4 11-11"/><path d="M24 31v11M17 42h14"/></symbol></defs></svg>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="mark" href="index.html"><span class="kb" data-kb="mark" aria-hidden="true"></span>Marcus Lolo</a>
+    <button class="menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="navLinks"><span class="bars" aria-hidden="true"></span>Menu</button>
+    <div class="links" id="navLinks">
+      <a href="about.html" aria-current="page">About</a><a href="music.html">Music</a><a href="performances.html">Performances</a><a href="teaching.html">Teaching</a><a href="press.html">Press</a><a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+<header class="ptop"><div class="crumb"><a href="index.html">Marcus Lolo</a><span aria-hidden="true">/</span><span>About</span></div><h1>About</h1><div class="kick"><p>Pianist, composer, bandleader and educator</p><span class="kb" data-kb="rule" aria-hidden="true"></span></div></header>
+<section class="band" id="about">
+  <div class="wrap sec">
+    <header><h2>About</h2></header>
+    <div>
+      <p class="lede">Music rooted in African heritage, <em>carried from Haitian rhythm to the jazz bandstand.</em></p>
+      <div class="acols">
+        <div>
+          <p class="drop">Marcus Lolo is a Haitian-American pianist, composer, bandleader and music educator with an active national and international performing career. His practice draws on Haitian folkloric music, Afro-Cuban and Latin music, classical music and jazz, and spans performance, recording, composition, orchestration and institutional leadership.</p>
+          <p>He has shared the stage with Take 6, Tia Fuller, Charenee Wade, Keyon Harrold, Curtis Lundy, Johnny O’Neal and the Buffalo Philharmonic Orchestra, at venues from Symphony Space, the National Black Theatre and S.O.B.’s in New York to Kleinhans Music Hall in Buffalo and the OKOK Club in Shanghai.</p>
+          <p>His current research at the Eastman School of Music brings traditional Haitian rhythms into the harmonic and idiomatic language of jazz, drawing on Claude Dauphin’s rhythm-family framework, through a rondo built on contrasting rhythmic families and a rara-based refrain. Before music became his full-time path he studied civil engineering.</p>
+        </div>
+        <figure class="ph"><img src="img/portrait-bw.jpg" alt="Portrait with leaf shadows across the face, black and white" loading="lazy"><figcaption class="note"><b>Shoot reference:</b> eyes closed, leaf shadows, late sun.</figcaption></figure>
+      </div>
+      <div class="facts">
+        <div><b>Eastman School of Music</b><span>M.M. Jazz Piano with Gary Versace, graduate scholarship, 2026–</span></div>
+        <div><b>University at Buffalo</b><span>B.M. Classical Piano with Eric Huebner and George Caldwell, 2022</span></div>
+        <div><b>Ignite Caribbean 30 Under 30</b><span>Honoree representing Haiti, 2022</span></div>
+        <div><b>Languages</b><span>English, French, Haitian Creole, Spanish</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<a class="nextpage" href="music.html"><small>Next</small><b>Music <i aria-hidden="true">→</i></b></a>
+<section class="band contact" id="contact">
+  <div class="wrap sec">
+    <header><h2>Contact</h2><div class="kb" data-kb="rule" aria-hidden="true"></div></header>
+    <div>
+      <p class="big">For concerts, recording sessions, arranging and teaching.</p>
+      <a class="mail" href="mailto:mlolo@u.rochester.edu">mlolo@u.rochester.edu</a>
+      <div class="cl"><button class="btn" id="copy" type="button">Copy email</button><a class="btn line" href="presskit.html">Press kit</a><a class="btn line" href="https://www.linkedin.com/in/marcus-lolo-9a6776b4/">LinkedIn</a></div>
+    </div>
+  </div>
+</section>
+<div class="pv" id="pv" aria-hidden="true"></div>
+<div class="mini" id="mini" role="region" aria-label="Now playing"></div>
+<footer>
+  <div class="wrap"><span>© 2026 Marcus Lolo, Buffalo and Rochester, New York</span><span><a href="presskit.html">Press kit</a><a href="https://www.allaboutjazz.com/musicians/marcus-lolo/">All About Jazz</a><a href="https://www.esm.rochester.edu/community/ecms-faculty/lolo-marcus/">Eastman</a><a href="#top">Top</a></span></div>
+  <details class="wrap shoot" id="shoot">
+    <summary>Photoshoot notes</summary>
+    <p>The photographs on this page are AI-generated mood images, not Marcus. They set the direction for a black-and-white photoshoot and get replaced by the real pictures.</p>
+    <ul class="shots" id="shots"></ul>
+    <button class="btn line" id="capToggle" type="button">Hide photo notes</button>
+  </details>
+</footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id)||document.createElement('div');
+
+/* drawn piano keys; every key plays a soft note */
+const WK=[0,2,4,5,7,9,11],BK=[[1,0],[3,1],[6,3],[8,4],[10,5]];
+const chord=[63,67,70,74,77];
+const kb=(start,oct,lit)=>{const W=22,H=96,B=14,BH=60,n=oct*7;let w='',b='';
+ for(let o=0;o<oct;o++){WK.forEach((s,i)=>{const m=start+o*12+s;w+=`<rect class="w${lit.includes(m)?' lit':''}" data-m="${m}" x="${(o*7+i)*W}" y="0" width="${W}" height="${H}"/>`});
+  BK.forEach(([s,i])=>{const m=start+o*12+s;b+=`<rect class="b${lit.includes(m)?' lit':''}" data-m="${m}" x="${(o*7+i+1)*W-B/2}" y="0" width="${B}" height="${BH}" rx="1.5"/>`})}
+ return {svg:`<svg viewBox="0 0 ${n*W} ${H}" PAR>${w}${b}</svg>`};};
+const conf={mark:[60,1,[]],rule:[60,2,chord],hero:[60,2,chord],strip:[24,9,chord.map(x=>x-12).concat(chord)]};
+document.querySelectorAll('[data-kb]').forEach(el=>{const c=conf[el.dataset.kb];el.innerHTML=kb(...c).svg.replace('PAR',el.dataset.kb==='strip'?'preserveAspectRatio="xMidYMin slice"':'')});
+let ac;
+const play=m=>{try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();
+ const f=440*Math.pow(2,(m-69)/12),t=ac.currentTime,g=ac.createGain();g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.22,t+.008);g.gain.exponentialRampToValueAtTime(.0008,t+2.2);g.connect(ac.destination);
+ [[1,'triangle',1],[2,'sine',.35],[3,'sine',.12]].forEach(([h,ty,a])=>{const o=ac.createOscillator(),og=ac.createGain();o.type=ty;o.frequency.value=f*h;og.gain.value=a;o.connect(og);og.connect(g);o.start(t);o.stop(t+2.3)})}catch(_){}};
+document.addEventListener('pointerdown',e=>{const k=e.target.closest&&e.target.closest('.kb rect');if(!k)return;
+ if(k.closest('.mark'))return;e.preventDefault();play(+k.dataset.m);k.classList.add('hit');setTimeout(()=>k.classList.remove('hit'),180)});
+
+const AM={"lafimen": {"p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/09/35/c4/0935c4d2-7156-0a94-dd6b-834837572d65/mzaf_371519166034153800.plus.aac.p.m4a", "u": "https://music.apple.com/us/album/lafimen-a-tribute-to-manno-charlemagne-feat-schadrack/1543681128?i=1543681133", "n": "Lafimen"}, "liz": {"p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/e2/b2/e0e2b200-261a-e3ca-376f-7e386c7625db/mzaf_16252697724959318123.plus.aac.p.m4a", "u": "https://music.apple.com/us/album/tainted-love/6767486278?i=6767486850", "n": "Tainted Love"}, "retrouve": {"p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/ed/de/ffedde80-c75a-c1b4-30a4-3d59bed94f6f/mzaf_8676657698177023115.plus.aac.p.m4a", "u": "https://music.apple.com/us/album/regain-the-strength-feat-marcus-lolo-derrick-harvin/6766953381?i=6766953391", "n": "Regain The Strength"}, "rgx": {"p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/fa/f5/d4/faf5d4d0-37f0-1e2a-82b4-af8f3adb2433/mzaf_15905151073178534699.plus.aac.p.m4a", "u": "https://music.apple.com/us/album/rg-x/1715848110?i=1715848111", "n": "RG X"}, "jimmylogy": {"p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/d2/20/a2/d220a217-07e4-ff71-0bf5-07305447986e/mzaf_8069275212727713663.plus.aac.p.m4a", "u": "https://music.apple.com/us/album/eighteen-o-four-feat-marcus-lolo-itunu-joe/1622297126?i=1622297377", "n": "Eighteen O Four"}};
+
+/* 30-second previews from Apple Music; inside a framed preview (like Claude's viewer) they open Apple Music instead */
+const PPI='<svg class="ring" viewBox="0 0 50 50" aria-hidden="true"><circle cx="25" cy="25" r="23"/></svg><span class="ic" aria-hidden="true"></span>';
+let canEmbedA=true;try{canEmbedA=window.self===window.top}catch(_){canEmbedA=false}
+function pp(m){return canEmbedA?`<button class="pp" type="button" data-src="${esc(m.p)}" data-u="${esc(m.u)}" aria-label="Play preview of ${esc(m.n)}" aria-pressed="false">${PPI}</button>`:`<a class="pp" href="${esc(m.u)}" target="_blank" rel="noopener" aria-label="Preview ${esc(m.n)} on Apple Music">${PPI}</a>`}
+const au=new Audio();au.preload='none';let curP=null;
+const setP=(b,on)=>{if(!b)return;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);b.setAttribute('aria-label',(on?'Pause preview of ':'Play preview of ')+b.getAttribute('aria-label').replace(/^(Play|Pause) preview of /,''))};
+au.addEventListener('timeupdate',()=>{if(curP&&au.duration)curP.style.setProperty('--p',au.currentTime/au.duration)});
+au.addEventListener('ended',()=>{if(curP){curP.style.setProperty('--p',0);setP(curP,false);curP=null}});
+au.addEventListener('pause',()=>{if(curP)setP(curP,false)});au.addEventListener('play',()=>{if(curP)setP(curP,true)});
+function bindPreviews(){document.querySelectorAll('.pp-slot').forEach(s=>{const t=document.createElement('div');t.innerHTML=pp(AM[s.dataset.am]);s.replaceWith(t.firstChild)})}
+document.addEventListener('click',e=>{const yt=e.target.closest('[data-yt]');if(yt){e.preventDefault();if(window.__showTrack)window.__showTrack(+yt.dataset.yt);return}
+ const b=e.target.closest('button.pp[data-src]');if(!b)return;
+ if(curP===b&&!au.paused){au.pause();return}
+ if(curP&&curP!==b){au.pause();curP.style.setProperty('--p',0);setP(curP,false)}
+ if(curP!==b){curP=b;au.src=b.dataset.src}
+ if(window.__stopVideo)window.__stopVideo();
+ au.play().catch(()=>{setP(b,false);location.href=b.dataset.u})});
+const IN={piano:'Piano',rhodes:'Fender Rhodes',organ:'Hammond organ',keys:'Keyboards',voice:'Voice'};
+const recs=[
+ {t:"I’m a Woman",ins:"piano,rhodes,organ",a:"Liz Cracchiolo",y:"2026",r:"Piano, Fender Rhodes, Hammond organ",u:"https://musicbase.net/just-a-girl-im-a-woman-0yxb6pn",i:"liz.jpg"},
+ {t:"Retrouve La Force",ins:"voice",a:"Johnbern Thomas",y:"2026",r:"Songwriter, arranger and lead vocalist, title track",u:"https://johnbernthomas.bandcamp.com/album/retrouve-la-force-regain-the-strength",i:"retrouve.jpg"},
+ {t:"RG X",ins:"organ",a:"Rutshelle Guillaume",y:"2023",r:"Organ",u:"https://www.youtube.com/watch?v=apPNDBZrpkM",i:"rgx.jpg"},
+ {t:"Soufle Van",ins:"keys,voice",a:"Johnbern Thomas feat. Pauline Jean",y:"2023",r:"Keyboards, background vocals, production",u:"https://www.youtube.com/watch?v=sXCYPv1qyIc",i:"souflevan.jpg"},
+ {t:"Jimmylogy",ins:"piano",a:"Jimmy Jean Felix",y:"2022",r:"Piano on “Eighteen O Four”",u:"https://music.apple.com/us/album/eighteen-o-four-feat-marcus-lolo-itunu-joe/1622297126?i=1622297377",i:"jimmylogy.jpg"}
+];
+$('recs').innerHTML=recs.map(x=>{const k=x.i.replace('.jpg',''),m=AM[k];return `<div class="rec"><div class="cv"><a href="${esc(x.u)}" tabindex="-1" aria-hidden="true"><img src="img/${esc(x.i)}" alt="" loading="lazy"></a>${m?pp(m):`<button class="pp" type="button" data-yt="1" aria-label="Watch ${esc(x.t)}">${PPI}</button>`}</div><div class="ins">${x.ins.split(',').map(k=>`<svg class="ic-${k}" aria-hidden="true"><title>${esc(IN[k])}</title><use href="#i-${k}"/></svg>`).join('')}</div><h5><a href="${esc(x.u)}">${esc(x.t)}</a></h5><div class="by">${esc(x.a)}, ${esc(x.y)}</div><div class="role">${esc(x.r)}</div>${m?`<div class="am">Preview: ${esc(m.n)} · <a href="${esc(m.u)}">Apple Music</a></div>`:`<div class="am">Not on Apple Music · <a href="#listen" data-yt="1">Watch the video</a></div>`}</div>`}).join('');
+bindPreviews();
+
+const shows=[
+ {y:2026,m:"December",n:"Eastman New Jazz Orchestra",w:"Kilbourn Hall, Rochester",x:"Pianist under Dave Rivello, also in October, with featured spots on Thomas Johnston’s Re-Encoding (premiere), Gil Evans’s Las Vegas Tango and John Oddo’s Theme in Search of a Movie.",u:"https://www.esm.rochester.edu/uploads/ENJO_12-1-26_online-program.pdf",l:"Programme"},
+ {y:2026,m:"November",n:"Noche Latina 3.0",w:"Revolver Records, Buffalo",x:"Bandleader of an Afro-Latin and Caribbean music series.",u:"https://thebuffalohive.com/miers-on-music-where-the-bands-are-live-music-in-and-around-wny-and-concert-news-2/",l:"The Buffalo Hive"},
+ {y:2026,m:"January",n:"Mayoral inauguration",w:"Kleinhans Music Hall, Buffalo",x:"Arranger and pianist for the National Anthem and “Lift Every Voice and Sing” with Love Supreme students and Buffalo String Works, before about 1,500 people.",u:"https://www.youtube.com/watch?v=lgPGkLyserg",l:"Watch"},
+ {y:2026,m:"2025–26",n:"Sessions at Revolver Records",w:"Buffalo",x:"Fender Rhodes with the Dominic Missana Band, joining hip-hop, instrumental music and collective improvisation.",u:"https://www.buffalospree.com/arts_entertainment/music/sessions-at-revolver-records-welcomes-all/article_5374cda9-29f2-4417-bd5f-1996f53fefe5.html",l:"Buffalo Spree"},
+ {y:2025,m:"November",n:"MIWA",w:"Icebox Project Space, Philadelphia",x:"Musical consultant and pianist for Talie and Lunise Cerin’s production joining live music, film, visual art and Haitian traditions, supported by the William Penn Foundation, the Independence Public Media Fund and the NEA.",u:"https://www.journeyarts.org/miwa-2026",l:"Programme"},
+ {y:2025,m:"October",n:"La Vida Loca",w:"Kleinhans Music Hall, Buffalo",x:"Guest pianist with the Buffalo Philharmonic Orchestra."},
+ {y:2025,m:"June",n:"BRIC Celebrate Brooklyn!",w:"Lena Horne Bandshell, Brooklyn",x:"Keyboards with Talie Cerin.",u:"https://www.mondolocal.org/celebrate-brooklyn-2025-opens-with-three-haitian-women-artists",l:"Mondo Local"},
+ {y:2025,m:"January",n:"Afromondo Showcase",w:"S.O.B.’s, New York",x:"Keyboards with Talie Cerin.",u:"https://www.mondolocal.org/afromondo-showcase-2025",l:"Mondo Local"},
+ {y:2024,m:"August",n:"Marcus Lolo and Friends",w:"Buffalo History Museum",x:"Bandleader in the Colored Musicians Club Sunday Night Jazz Series.",u:"https://ukulele-duck-cn7f.squarespace.com/events/august-2024-sunday-night-jazz-series",l:"Event"},
+ {y:2023,m:"May",n:"Gift to the Community",w:"Slee Hall, University at Buffalo",x:"Headlined with UB faculty and members of the Buffalo Philharmonic Orchestra.",u:"https://www.buffalo.edu/ubnow/stories/2023/04/community-concert.html",l:"UBNow"},
+ {y:2021,m:"October",n:"State of the University Address",w:"University at Buffalo, 175th anniversary",x:"Composed and performed original music.",u:"https://arts-sciences.buffalo.edu/college/about-the-college/college-stories/featured-stories/lolo-student-pianist.html",l:"Story"}
+];
+const yrs=[...new Set(shows.filter(s=>s.y>=2025).map(s=>s.y))],old=shows.filter(s=>s.y<2025);
+$('years').innerHTML=yrs.map(y=>`<div class="year"><h3>${y}</h3><ul class="ev">${shows.filter(s=>s.y===y).map(s=>`<li data-pv="s${shows.indexOf(s)}"><h4>${esc(s.n)}</h4><span class="m">${esc(s.m)}, ${esc(s.w)}</span><p>${esc(s.x)}${s.u?` <a href="${esc(s.u)}">${esc(s.l)}</a>`:''}</p></li>`).join('')}</ul></div>`).join('')+(old.length?`<div class="year early"><h3>Earlier</h3><ul class="ev">${old.map(s=>`<li data-pv="s${shows.indexOf(s)}"><h4>${s.u?`<a href="${esc(s.u)}">${esc(s.n)}</a>`:esc(s.n)}</h4><span class="m">${esc(s.m)} ${s.y}, ${esc(s.w)}</span></li>`).join('')}</ul></div>`:'');
+
+const press=[
+ ["Profiles and interviews",[
+  ["Pappy’s Most Resonant Note","Chamber Music America, 2022","https://chambermusicamerica.org/articles/pappys-most-resonant-note/"],
+  ["Marcus Lolo fuses styles, cultural influences on Gusto Sessions","The Buffalo News, 2022","https://buffalonews.com/life-entertainment/music/marcus-lolo-fuses-styles-cultural-influences-on-gusto-sessions-podcast/article_4989d8d4-48c0-11ed-8e6b-c72508975420.html"],
+  ["Stretching Musical Boundaries","At Buffalo Magazine, 2022","https://www.buffalo.edu/atbuffalo/print-issues.host.html/content/shared/www/alumni/stories/student-stories/stretching-musical-boundaries.detail.html"],
+  ["Questions for Marcus Lolo, UB music student","UB Neighbor, 2022","https://www.buffalo.edu/content/dam/www/community/UB%20Neighbor%20Spring%202022.pdf#page=6"],
+  ["Undergraduate’s musical journeys redefine ‘student’ boundaries","UBNow, 2021","https://www.buffalo.edu/home/story-repository.host.html/content/shared/university/news/ub-reporter-articles/stories/2021/10/lolo-student-pianist.detail.html"],
+  ["The Green Room w/ Marcus Lolo","Caribbean Cadence podcast, 2021","https://music.amazon.com/podcasts/89a86172-3ee4-48e5-b9ff-52f6cd640649/caribbean-cadence-the-green-room"],
+  ["Next-gen jazz pianist releases captivating and meaningful new single","JazzBuffalo, 2020","https://jazzbuffalo.org/2020/12/15/next-gen-jazz-pianist-marcus-lolo-releases-captivating-and-meaningful-new-single/"],
+  ["Television interview with Chelsea Lovell","WIVB News 4 Buffalo","https://www.youtube.com/watch?v=K-BDXdJZOro&t=19s"]
+ ]],
+ ["Reviews of recordings",[
+  ["Reviewed: Chet Baker, Liz Cracchiolo, Miles Davis","Jazz Journal (UK), 2026","https://jazzjournal.co.uk/2026/08/10/reviewed-chet-baker-liz-cracchiolo-miles-davis/"],
+  ["Album review: Liz Cracchiolo, I’m a Woman","Bebop Spoken Here (UK), 2026","https://lance-bebopspokenhere.blogspot.com/2026/12/album-review-liz-cracchiolo-just-girlim.html"],
+  ["A Woman’s Voice: Lisa Rich, Liz Cracchiolo","Jazz Weekly, 2026","https://jazzweekly.com/2026/09/a-womans-voicelisa-rich-i-still-rise-liz-cracchiolo-im-a-woman/"],
+  ["Song of the Day: “Tainted Love”","All About Jazz, 2026","https://www.allaboutjazz.com/media/track-tainted-love-by-liz-cracchiolo"],
+  ["New Jazz Releases","WTJU 91.1 FM, 2026","https://www.wtju.net/new-jazz-releases-09-21-2026/"],
+  ["Roots & Byways","Different Noises, 2026","https://bobosborne.substack.com/p/roots-and-byways"],
+  ["Liz Cracchiolo – I’m a Woman","Quiet Coast, 2026","https://quietcoastmusic.com/liz-cracchiolo-im-a-woman/"]
+ ]],
+ ["Haitian press",[
+  ["Johnbern Thomas chante la résilience dans « Regain The Strength »","Le National, 2026","https://www.lenational.org/article/culture/3309/musique-johnbern-thomas-chante-la-resilience-dans-son-nouvel-album-regain-the-strength"],
+  ["« Soufle Van » de John Bern Thomas : entre folklore et jazz","Le Nouvelliste, 2023","https://lenouvelliste.com/article/242710/soufle-van-de-john-bern-thomas-entre-folklore-et-jazz"]
+ ]],
+ ["Performances and listings",[
+  ["Noche Latina 3.0 with Marcus Lolo","The Buffalo Hive, 2026","https://thebuffalohive.com/miers-on-music-where-the-bands-are-live-music-in-and-around-wny-and-concert-news-2/"],
+  ["Sessions at Revolver Records Welcomes All","Buffalo Spree, 2026","https://www.buffalospree.com/arts_entertainment/music/sessions-at-revolver-records-welcomes-all/article_5374cda9-29f2-4417-bd5f-1996f53fefe5.html"],
+  ["Celebrate Brooklyn 2025 opens with three Haitian women artists","Mondo Local, 2025","https://www.mondolocal.org/celebrate-brooklyn-2025-opens-with-three-haitian-women-artists"],
+  ["Make Music Day 2025 celebrates free music across New York","NYS Music, 2025","https://nysmusic.com/2025/06/18/make-music-day-2025-celebrates-free-music-across-new-york/"],
+  ["Sunday Night Jazz Series: Marcus Lolo and Friends","The Buffalo Hive, 2024","https://thebuffalohive.com/where-the-bands-are-this-week-in-live-music-and-concert-news-2/"],
+  ["Concert offers ‘musical coming together’ for Buffalo community","UBNow, 2023","https://www.buffalo.edu/ubnow/stories/2023/04/community-concert.html"],
+  ["UB choreographer tells a story of the joy of jazz","JazzBuffalo, 2023","https://jazzbuffalo.org/2023/04/16/ub-choreographer-tells-a-story-of-the-joy-of-jazz/"],
+  ["Ignite Caribbean 30 Under 30 honorees","Institute of Caribbean Studies, 2022","https://ignitecaribbean.org/home-2022/"]
+ ]]
+];
+$('pressGroups').innerHTML=press.map(g=>`<div class="pgroup"><h3>${esc(g[0])}</h3><ul class="plist">${g[1].map((p,j)=>`<li${j>1?' class="more"':''}><a data-pv="p${press.indexOf(g)}-${j}" href="${esc(p[2])}"><span class="t">${esc(p[0])}</span><span class="o">${esc(p[1])}</span></a></li>`).join('')}</ul></div>`).join('');
+
+const pa=$('pressAll'),pg=$('pressGroups'),pn=press.reduce((n,g)=>n+g[1].length,0);
+const setPress=o=>{pg.classList.toggle('all',o);pa.setAttribute('aria-expanded',o);pa.textContent=o?'Show fewer':`Show all ${pn} articles`};
+pa.addEventListener('click',()=>setPress(!pg.classList.contains('all')));setPress(false);
+const shots=[
+ ["Opening portrait","Tall and vertical: dark suit at a grand piano in profile, plain backdrop, one hard flash for a sharp shadow."],
+ ["Close portrait","Eyes closed, linen shirt, leaf shadows across the face in late sun."],
+ ["After hours","Fender Rhodes in a record shop at night, one hard side light and haze. Revolver Records would be ideal."],
+ ["The stage","Full length beside a closed grand piano, empty stage, single spotlight. Kilbourn or Kleinhans."],
+ ["Teaching","With students at an upright piano, real laughter, window light."],
+ ["Extras","Hands on keys from above, Haitian drums or rara horns as props, one wide shot with a band."]
+];
+$('shots').innerHTML=shots.map(s=>`<li><b>${esc(s[0])}</b>${esc(s[1])}</li>`).join('');
+
+
+/* phone menu */
+const nav=document.querySelector('nav'),mb=$('menuBtn');
+const setMenu=o=>{nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.lastChild.textContent=o?'Close':'Menu'};
+mb.addEventListener('click',()=>setMenu(!nav.classList.contains('open')));
+$('navLinks').addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){setMenu(false);mb.focus()}});
+document.addEventListener('click',e=>{if(nav.classList.contains('open')&&!nav.contains(e.target))setMenu(false)});
+
+/* upcoming dates: add shows here as {d:'YYYY-MM-DD',n:'Event',w:'Venue, City',u:'link (optional)'} */
+const upcoming=[];
+const pad=n=>String(n).padStart(2,'0'),now=new Date(),today=`${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}`;
+const next=upcoming.filter(x=>x.d>=today).sort((a,b)=>a.d<b.d?-1:1);
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const fmt=d=>{const [y,m,dd]=d.split('-').map(Number);return {mon:MON[m-1],day:dd,long:new Date(y,m-1,dd).toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'})}};
+const hn=$('heroNext');
+if(next.length){const x=next[0],f=fmt(x.d);hn.innerHTML=`<div class="cal"><small>${f.mon}</small><strong>${f.day}</strong></div><span><b>Next performance</b>${esc(x.n)}, ${esc(x.w)}</span>`;
+ $('upnext').innerHTML=`<h3>Upcoming</h3><div>${next.map(x=>`<p>${esc(fmt(x.d).long)}: ${x.u?`<a href="${esc(x.u)}">${esc(x.n)}</a>`:esc(x.n)}, ${esc(x.w)}</p>`).join('')}</div>`;}
+else{hn.href='#contact';hn.innerHTML=`<div class="cal none" aria-hidden="true"><small>Next</small><strong>…</strong></div><span><b>Next performance</b>New dates will be announced here. Booking enquiries welcome.</span>`;
+ $('upnext').innerHTML=`<h3>Upcoming</h3><p>No dates are announced right now. New performances will be listed here first. <a href="#contact">Booking enquiries</a></p>`;}
+
+/* listen and watch player */
+const tracks=[
+ {t:'Lafimen',a:'Marcus Lolo feat. Schadrack, 2020',y:'zzXa5Ot5eEg',img:'lafimen-still-bw.jpg',th:'lafimen.jpg'},
+ {t:'Soufle Van',a:'Johnbern Thomas feat. Pauline Jean, 2023. Keyboards',y:'sXCYPv1qyIc',img:'souflevan.jpg',th:'souflevan.jpg'},
+ {t:'RG X',a:'Rutshelle Guillaume, 2023. Organ',y:'apPNDBZrpkM',img:'rgx.jpg',th:'rgx.jpg',sq:1},
+ {t:'Live at the mayoral inauguration',a:'Kleinhans Music Hall, Buffalo, 2026. Arranger and piano',y:'lgPGkLyserg'}
+];
+let cur=0;
+const stage=$('stage'),nowEl=$('now'),tl=$('tracks');
+tl.innerHTML='<li>Listen and watch</li>'+tracks.map((x,i)=>`<li><button type="button" data-i="${i}"><span>${x.th?`<img class="th" src="img/${esc(x.th)}" alt="">`:`<span class="ph0"><span class="kb" data-kb="mark"></span></span>`}</span><span><span class="t">${esc(x.t)}</span><span class="a">${esc(x.a)}</span></span><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span></button></li>`).join('');
+tl.querySelectorAll('.kb').forEach(el=>{el.innerHTML=kb(...conf.mark).svg.replace('PAR','')});
+/* YouTube refuses to play inside a framed preview (such as this artifact viewer); there the stage links out instead */
+let canEmbed=true;try{canEmbed=window.self===window.top}catch(_){canEmbed=false}
+const show=(i,play)=>{i=(i+tracks.length)%tracks.length;cur=i;const x=tracks[i];if(!canEmbed)play=false;if(play)au.pause();
+ tl.querySelectorAll('button').forEach(b=>{const on=+b.dataset.i===i;b.setAttribute('aria-current',on);b.classList.toggle('playing',on&&play)});
+ const yt='https://www.youtube.com/watch?v='+x.y;
+ nowEl.innerHTML=`<div><b>${esc(x.t)}</b><br><span>${esc(x.a)}</span></div><a href="${esc(yt)}">Open on YouTube</a>`;
+ if(play){stage.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${esc(x.y)}?autoplay=1&rel=0" title="${esc(x.t)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;mini(true)}
+ else if(!canEmbed){stage.innerHTML=`<a class="face" href="https://www.youtube.com/watch?v=${esc(x.y)}" target="_blank" rel="noopener" aria-label="Play ${esc(x.t)} on YouTube">${x.img?`<img class="${x.sq?'sq':''}" src="img/${esc(x.img)}" alt="">`:''}<span class="pb"></span><span class="yt">Plays on YouTube</span></a>`}
+ else{if(canEmbed&&miniOn)mini(false);stage.innerHTML=`<button class="face" type="button" aria-label="Play ${esc(x.t)}">${x.img?`<img class="${x.sq?'sq':''}" src="img/${esc(x.img)}" alt="">`:''}<span class="pb"></span></button>`;stage.querySelector('.face').addEventListener('click',()=>show(cur,true))}};
+tl.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i,true)});
+document.querySelectorAll('[data-play],#heroListen').forEach(a=>a.addEventListener('click',()=>show(0,true)));
+/* mini player: stays at the bottom while music plays and the player is out of view */
+const mb2=$('mini'),ic={prev:'<path d="M15 5l-7 7 7 7"/>',next:'<path d="M9 5l7 7-7 7"/>',x:'<path d="M6 6l12 12M18 6L6 18"/>',ext:'<path d="M14 5h5v5M19 5l-8 8M17 14v5H5V7h5"/>'};
+const svg=k=>`<svg viewBox="0 0 24 24" aria-hidden="true">${ic[k]}</svg>`;
+let miniOn=false,playerSeen=true;
+const ytu=i=>'https://www.youtube.com/watch?v='+tracks[(i+tracks.length)%tracks.length].y;
+const placeMini=()=>{const v=miniOn&&!playerSeen;mb2.classList.toggle('on',v);document.body.classList.toggle('has-mini',v);mb2.inert=!v};
+function mini(on){miniOn=on;
+ if(on){const x=tracks[cur],ext=!canEmbed;
+  const step=(d,l)=>ext?`<a href="${esc(ytu(cur+d))}" target="_blank" rel="noopener" data-step="${d}" aria-label="${l} (opens YouTube)">${svg(d<0?'prev':'next')}</a>`:`<button type="button" data-step="${d}" aria-label="${l}">${svg(d<0?'prev':'next')}</button>`;
+  mb2.classList.toggle('playing',!ext);
+  mb2.innerHTML=`${x.th?`<img class="th" src="img/${esc(x.th)}" alt="">`:`<span class="ph0"><span class="kb">${kb(...conf.mark).svg.replace('PAR','')}</span></span>`}<div class="tx"><b>${ext?'':'<span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>'}<em>${esc(x.t)}</em></b><span>${ext?'Opened on YouTube':esc(x.a)}</span></div><div class="ctl">${step(-1,'Previous')}${step(1,'Next')}<a class="go" href="#listen">${ext?'Player':'Show video'}</a><button type="button" data-close aria-label="${ext?'Close':'Stop and close'}">${svg('x')}</button></div>`}
+ placeMini()}
+mb2.addEventListener('click',e=>{const t=e.target.closest('[data-step],[data-close]');if(!t)return;
+ if(t.dataset.close!==undefined){if(canEmbed)show(cur,false);mini(false);return}
+ const d=+t.dataset.step;show(cur+d,true);if(!canEmbed)mini(true)});
+stage.addEventListener('click',e=>{if(e.target.closest('a.face'))mini(true)});
+if('IntersectionObserver' in window)new IntersectionObserver(es=>{playerSeen=es[0].isIntersecting;placeMini()},{threshold:.35}).observe(document.querySelector('.player')||document.body);
+window.__showTrack=i=>{show(i,true);document.getElementById('listen').scrollIntoView({block:'center'})};
+window.__stopVideo=()=>{if(stage.querySelector('iframe')){show(cur,false);mini(false)}};
+show(0,false);
+/* opening photo stays put while the page slides over it; a tall opening scrolls to its end first */
+if(document.querySelector('.hero')){const hero=document.querySelector('.hero'),about=hero.nextElementSibling;
+ const fit=()=>hero.style.setProperty('--ht',Math.min(66,innerHeight-hero.offsetHeight)+'px');
+ let tick=0;const dim=()=>{tick=0;const t=about.getBoundingClientRect().top;hero.style.setProperty('--dim',(Math.min(1,Math.max(0,(innerHeight-t)/innerHeight))*.4).toFixed(3))};
+ fit();dim();addEventListener('resize',()=>{fit();dim()});addEventListener('scroll',()=>{if(!tick){tick=1;requestAnimationFrame(dim)}},{passive:true});
+ if('ResizeObserver' in window)new ResizeObserver(fit).observe(hero)}
+/* hover previews on performances and press, for mouse and trackpad only */
+if(matchMedia('(hover:hover) and (pointer:fine)').matches){
+ const pv=$('pv'),yc={2026:'var(--ind)',2025:'var(--crim)'},gc=['var(--ind)','var(--crim)','var(--sea)','var(--plum)'];
+ const cover=t=>/Cracchiolo|Tainted Love/.test(t)?'liz.jpg':/Regain The Strength/.test(t)?'retrouve.jpg':/Soufle Van/.test(t)?'souflevan.jpg':/new single/.test(t)?'lafimen.jpg':'';
+ const fill=(k,el)=>{if(k==='x'){const d=el.dataset;return d.img?`<img src="img/${esc(d.img)}" alt=""><span class="cap">${esc(d.cap||'')}</span>`:`<div class="card" style="--c:${d.c}"><small>${esc(d.k||'')}</small><b>${esc(d.b)}</b><span>${esc(d.cap||'')}</span></div>`}if(k[0]==='s'){const s=shows[+k.slice(1)];return `<div class="card" style="--c:${yc[s.y]||'var(--sea)'}"><small>${esc(s.m)}${/\d/.test(s.m)?'':' '+s.y}</small><b>${esc(s.n)}</b><span>${esc(s.w)}</span></div>`}
+  const [g,j]=k.slice(1).split('-').map(Number),it=press[g][1][j],c=cover(it[0]+' '+it[1]);
+  return c?`<img src="img/${c}" alt=""><span class="cap">${esc(it[1])}</span>`:`<div class="card" style="--c:${gc[g]}"><small>${esc(press[g][0])}</small><b>${esc(it[1].replace(/, \d{4}$/,''))}</b><span>${esc((it[1].match(/\d{4}$/)||[''])[0])}</span></div>`};
+
+ /* real images for some rows: shows by index, press by group-item */
+ const SIMG={
+  1:{f:'noche-latina-flyer.jpg',c:'Flyer · Revolver Records',ar:.701},
+  2:{f:'inauguration-wgrz.jpg',c:'WGRZ broadcast of the inauguration',ar:16/9},
+  3:{f:'spree-revolver.jpg',c:'Sessions at Revolver Records · Buffalo Spree',ar:1.905},
+  4:{f:'miwa.jpg',c:'MIWA · Journey Arts',ar:1.499},
+  6:{f:'celebrate-brooklyn.jpg',c:'Talie Cerin at Celebrate Brooklyn · Mondo Local',ar:1.499},
+  7:{f:'afromondo.jpg',c:'Mondo Local',ar:1.783},
+  8:{f:'sunday-night-jazz-flyer.jpg',c:'Flyer · Colored Musicians Club',ar:.772}};
+ const PIMG={
+  '0-0':{f:'cma-pappy.jpg',c:'Dawn Berry-Walker · Chamber Music America',ar:1.725},
+  '0-1':{f:'bn-quartet.jpg',c:'Photo: Jeff Miers, The Buffalo News',ar:1.905},
+  '0-6':{f:'jazzbuffalo-studio.jpg',c:'JazzBuffalo',ar:1.502},
+  '0-7':{f:'wivb-interview.jpg',c:'WIVB News 4 Buffalo',ar:16/9},
+  '1-0':{f:'jazzjournal-liz.jpg',c:'Liz Cracchiolo · Photo: Michelle Rooney, Jazz Journal',ar:1.131},
+  '2-0':{f:'lenational.jpg',c:'Le National',ar:1.502},
+  '2-1':{f:'nouvelliste-soufle.jpg',c:'Soufle Van poster · Le Nouvelliste',ar:1},
+  '3-0':{f:'noche-latina-flyer.jpg',c:'Flyer · Revolver Records',ar:.701},
+  '3-1':{f:'spree-revolver.jpg',c:'Sessions at Revolver Records · Buffalo Spree',ar:1.905},
+  '3-2':{f:'celebrate-brooklyn.jpg',c:'Talie Cerin at Celebrate Brooklyn · Mondo Local',ar:1.499},
+  '3-4':{f:'sunday-night-jazz-flyer.jpg',c:'Flyer · Colored Musicians Club',ar:.772},
+  '3-6':{f:'jazzbuffalo-anna.jpg',c:'JazzBuffalo',ar:1.071}};
+ const real=k=>k[0]==='s'?SIMG[k.slice(1)]:k[0]==='p'?PIMG[k.slice(1)]:null;
+ const fill2=(k,el)=>{const im=real(k);return im?`<img src="img/pv/${im.f}" alt=""><span class="cap">${esc(im.c)}</span>`:fill(k,el)};
+ const ratio=el=>{const im=real(el.dataset.pv);if(im)return im.ar;const t=document.createElement('div');t.innerHTML=fill(el.dataset.pv,el);return t.querySelector('img')?1:.8};
+ let cur=null,host=null,W=220,H=275,tx=0,ty=0,x=0,y=0,raf=0,px=-1,py=-1,hideT=0,sraf=0;pv.innerHTML='';
+ document.querySelectorAll('[data-pv]').forEach(el=>{const t=document.createElement('div');t.innerHTML=fill2(el.dataset.pv,el);const im=t.querySelector('img');if(im){const i=new Image();i.src=im.src}});
+ /* the fixed spot: the column beside the list (under the year or group title), or the reserved slot in a home row */
+ const spot=el=>{const g=el.closest('.year,.pgroup');let col,top=76,bot=innerHeight-16;
+  if(g){const h=g.querySelector(':scope>h3');col=h.getBoundingClientRect();const rg=document.createRange();rg.selectNodeContents(h);top=Math.max(top,rg.getBoundingClientRect().bottom+24);bot=Math.min(bot,g.getBoundingClientRect().bottom-20)}
+  else{const s=el.querySelector('.sp');if(!s)return null;col=s.getBoundingClientRect()}
+  const w=Math.min(240,col.width-8);if(w<150)return null;return {x:col.left,w,top,bot}};
+ const target=()=>{const s=spot(cur);if(!s)return false;W=s.w;H=Math.min(360,Math.round(W/ratio(cur)));pv.style.width=W+'px';pv.style.height=H+'px';
+  const r=cur.getBoundingClientRect();tx=s.x;ty=Math.min(innerHeight-16-H,Math.max(s.top,Math.min(s.bot-H,r.top)));return true};
+ const loop=()=>{y+=(ty-y)*.2;x=tx;pv.style.height=H+'px';pv.style.transform=`translate3d(${x.toFixed(1)}px,${y.toFixed(1)}px,0)`;raf=Math.abs(ty-y)>.3?requestAnimationFrame(loop):0};
+ const kick=()=>{if(!raf)raf=requestAnimationFrame(loop)};
+ const swap=el=>{const l=document.createElement('div');l.className='pvl';l.innerHTML=fill2(el.dataset.pv,el);pv.appendChild(l);requestAnimationFrame(()=>requestAnimationFrame(()=>l.classList.add('on')));const old=[...pv.children].slice(0,-1);setTimeout(()=>old.forEach(o=>o.remove()),300)};
+ const hide=()=>{clearTimeout(hideT);hideT=setTimeout(()=>{cur=null;pv.classList.remove('on')},140)};
+ const at=el=>{if(!el)return hide();clearTimeout(hideT);const prev=cur;if(el!==cur){cur=el}
+  if(!target()){cur=null;pv.classList.remove('on');return}
+  if(el!==prev)swap(el);
+  const g=el.closest('.year,.pgroup,.idx');if(!pv.classList.contains('on')||g!==host){host=g;x=tx;y=ty;pv.style.transform=`translate3d(${x}px,${y}px,0)`;pv.classList.add('on')}kick()};
+ document.addEventListener('pointermove',e=>{if(e.pointerType&&e.pointerType!=='mouse'&&e.pointerType!=='pen')return;px=e.clientX;py=e.clientY;const el=e.target.closest&&e.target.closest('[data-pv]');if(el||cur)at(el)},{passive:true});
+ document.documentElement.addEventListener('pointerleave',()=>{px=-1;hide()});
+ addEventListener('scroll',()=>{if(px<0||sraf)return;sraf=requestAnimationFrame(()=>{sraf=0;const t=document.elementFromPoint(px,py);const el=t&&t.closest&&t.closest('[data-pv]');if(el||cur)at(el)})},{passive:true});
+}
+
+/* mockup: gentle reveals as things come into view */
+if(matchMedia('(prefers-reduced-motion:no-preference)').matches&&'IntersectionObserver' in window){
+ document.documentElement.classList.add('mo');
+ const tag=(sel,c)=>document.querySelectorAll(sel).forEach(e=>e.classList.add(c));
+ tag('.ptop h1,.sec>header h2,.idx b,.nextpage b','rh');
+ tag('.ptop .kick,.lede,.acols>div>p,.facts>div,.part,.lead>div,.player,.rec,.collab,.upnext,.year,.ev li,.roles-list li,.tgrid>div:last-child>*,.pgroup,.big,.mail,.cl,.tz,.idx a .t,.feat .tz','rv');
+ tag('.acols .ph,.tgrid .ph,.lead .cover,.tz .im','ri');
+ document.querySelectorAll('.recs,.facts,.ev,.feat,.roles-list').forEach(p=>[...p.children].forEach((c,i)=>{const t=c.classList.contains('rv')?c:c.querySelector('.rv')||c;t.style.setProperty('--d',(Math.min(i,6)*.08)+'s')}));
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+ document.querySelectorAll('.rv,.rh,.ri').forEach(e=>io.observe(e));
+}
+const tg=$('capToggle');
+tg.addEventListener('click',()=>{const off=document.body.classList.toggle('cap-off');tg.textContent=off?'Show photo notes':'Hide photo notes'});
+$('copy').addEventListener('click',async e=>{
+ try{await navigator.clipboard.writeText('mlolo@u.rochester.edu');e.target.textContent='Copied'}catch(_){e.target.textContent='Select & copy'}
+ setTimeout(()=>e.target.textContent='Copy email',2000);
+});
+}
+</script>
+</body>
+</html>
